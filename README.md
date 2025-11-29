@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ORION AI
 
 **Autonomous Business Operations Engine**
@@ -38,3 +39,6 @@ ORION AI is an enterprise-grade system designed to automate business operations 
    npm install
    npm run dev
    ```
+=======
+# Orion-Ai
+>>>>>>> 3edbdb04cd0b1f28f0cdcfdd908c793222f83394
